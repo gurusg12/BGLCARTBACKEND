@@ -1,0 +1,17 @@
+{
+  "name": "bglcart-backend",
+  "description": "BGLCart Backend — Node.js, Express, SQLite, financial ledger, and Gemini AI shopping assistant API (/api/v1).",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "better-sqlite3": "^13.2.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2"
+  }
+}
